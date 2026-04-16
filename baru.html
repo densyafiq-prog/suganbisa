@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Iklan Toko Sepatu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Banner -->
+    <div class="banner">
+        <h1>VΞLØRΛ STRΞΞT</h1>
+        <p>𝐓𝐞𝐦𝐮𝐤𝐚𝐧 𝐬𝐞𝐩𝐚𝐭𝐮 𝐤𝐞𝐫𝐞𝐧 𝐝𝐞𝐧𝐠𝐚𝐧 𝐡𝐚𝐫𝐠𝐚 𝐭𝐞𝐫𝐛𝐚𝐢𝐤!</p>
+    </div>
+    <div class="link-aplikasi">
+    <a href="https://wa.me/6285134917424" target="_blank" class="btn-app wa">WhatsApp</a>
+    <a href="https://instagram.com/den.syafiq__" target="_blank" class="btn-app ig">Instagram</a>
+    <a href="https://shopee.co.id/tokokamu" target="_blank" class="btn-app shopee">Shopee</a>
+</div>
+
+    <!-- Produk -->
+    <div class="produk">
+        <div class="card">
+            <img src="adidas1.jpeg" onclick="openPopup(this)">
+            <h3>Sepatu Sport</h3>
+            <div class="harga">Rp 299.000</div>
+        </div>
+
+        <div class="card">
+            <img src="adidas2.jpeg" onclick="openPopup(this)">
+            <h3>Sepatu Casual</h3>
+            <div class="harga">Rp 249.000</div>
+        </div>
+
+        <div class="card">
+            <img src="adidas3.jpeg" onclick="openPopup(this)">
+            <h3>Sepatu Running</h3>
+            <div class="harga">Rp 349.000</div>
+        </div>
+    </div>
+
+    <!-- POPUP -->
+    <div id="popup" class="popup">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <img id="popupImg">
+    </div>
+
+    <script>
+        function openPopup(img) {
+            document.getElementById("popup").style.display = "flex";
+            document.getElementById("popupImg").src = img.src;
+        }
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    </script>
+
+   <div class="running-text">
+    <div class="text-wrapper">
+        <span>🔥 PROMO BESAR! DISKON 50% • GRATIS ONGKIR • BELI SEKARANG! 🔥</span>
+        <span>🔥 PROMO BESAR! DISKON 50% • GRATIS ONGKIR • BELI SEKARANG! 🔥</span>
+        <span>🔥 PROMO BESAR! DISKON 50% • GRATIS ONGKIR • BELI SEKARANG! 🔥</span>
+        <span>🔥 PROMO BESAR! DISKON 50% • GRATIS ONGKIR • BELI SEKARANG! 🔥</span>
+        <span>🔥 PROMO BESAR! DISKON 50% • GRATIS ONGKIR • BELI SEKARANG! 🔥</span>
+        <span>🔥 PROMO BESAR! DISKON 50% • GRATIS ONGKIR • BELI SEKARANG! 🔥</span>
+    </div>
+</div>
+
+</body>
+</html>
